@@ -6,6 +6,7 @@
 
 <br/>
 
+[![Website](https://img.shields.io/badge/Portfolio-muruganantham6301.github.io-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://muruganantham6301.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-muruganantham--m-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muruganantham-m)
 [![Email](https://img.shields.io/badge/Email-ananth.6301%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ananth.6301@gmail.com)
 ![Location](https://img.shields.io/badge/Chennai,_India-7C3AED?style=flat-square&logo=googlemaps&logoColor=white)
@@ -136,6 +137,7 @@ Static web app containerised with Docker, using a Git branching workflow and she
 **Let's build reliable infrastructure together.**
 Open to DevOps and Cloud Infrastructure opportunities — feel free to reach out.
 
+[![Website](https://img.shields.io/badge/Visit_my_portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muruganantham6301.github.io)
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muruganantham-m)
 [![Email](https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ananth.6301@gmail.com)
 
