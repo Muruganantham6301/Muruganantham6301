@@ -54,7 +54,7 @@ open_to:     DevOps / Cloud Infrastructure roles
 ### 💼 Experience
 
 **DevOps Engineer** · White Mastery Systems Pvt Ltd
-<sub>Current role</sub>
+<sub>Aug 2026 – Present</sub>
 
 - Administer production and staging Linux servers on **OVHcloud** bare metal, running **30+ Docker containers** across multiple teams
 - Automate builds and deployments with **GitHub Actions** CI/CD on self-hosted runners in Docker
@@ -66,7 +66,7 @@ open_to:     DevOps / Cloud Infrastructure roles
 - Investigated a CI/CD security incident on the server side and coordinated secret rotation
 
 **AWS DevOps Engineer** · Prime Edge Info Solutions Pvt Ltd
-<sub>Previous role · from Jan 2025</sub>
+<sub>Jan 2025 – Jun 2026</sub>
 
 - Built CI/CD pipelines with **AWS CodePipeline + CodeDeploy**, cutting manual deployment effort by **30%**
 - Migrated on-premise servers to **Proxmox** virtualisation, improving resource utilisation by **40%**
