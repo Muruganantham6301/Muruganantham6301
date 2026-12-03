@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,50:1a0a2e,100:7C3AED&height=200&section=header&text=Muruganantham%20M&fontSize=48&fontColor=EDE9FE&fontAlignY=36&desc=AWS%20DevOps%20Engineer%20%C2%B7%20Cloud%20Infrastructure%20%26%20Automation&descAlignY=58&descSize=16&descColor=C4B5FD&animation=fadeIn" width="100%" alt="Muruganantham M — AWS DevOps Engineer"/>
+<img src="./assets/header.svg" width="100%" alt="Muruganantham M — AWS DevOps Engineer"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=620&height=30&lines=Automating+deployments+on+AWS;Infrastructure+as+Code+with+Terraform+%26+Ansible;Running+Linux+servers+%26+Docker+in+production" alt="Typing SVG"/>
 
@@ -145,6 +145,6 @@ Open to AWS DevOps and Cloud Infrastructure roles — feel free to reach out.
 
 <img src="https://komarev.com/ghpvc/?username=Muruganantham6301&label=Profile%20views&color=7c3aed&style=flat-square" alt="Profile views"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:1a0a2e,100:0D0221&height=100&section=footer" width="100%" alt=""/>
+<img src="./assets/footer.svg" width="100%" alt=""/>
 
 </div>
